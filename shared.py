@@ -13,9 +13,8 @@ from typing import Any
 from dotenv import load_dotenv
 from openai import AsyncOpenAI
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
-DB_PATH = REPO_ROOT / "questions.db"
-ENV_PATH = REPO_ROOT / ".env.local"
+DB_PATH = Path("questions.db")
+ENV_PATH = Path(".env.local")
 
 OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
 
