@@ -15,7 +15,7 @@ pip install -r requirements.txt
 
 ## Environment
 
-Loads `.env.local` from the repo root. Required keys:
+Loads `.env.local` from the current directory (i.e. `python/`). Required keys:
 
 - `OPENROUTER_API_KEY` (`recommend_movies.py`)
 - `MDBLIST_API_KEY` (`fetch_movie_metadata.py`)
